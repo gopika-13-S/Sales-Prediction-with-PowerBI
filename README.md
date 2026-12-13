@@ -40,6 +40,12 @@ python sales_prediction.py
 
 Generated analysis files are available in [`sales excution/`](sales%20excution/).
 
+## Visual outputs
+
+![Actual versus predicted sales](sales%20excution/actual_vs_predicted.png)
+
+![Feature importance](sales%20excution/feature_importance.png)
+
 ## Outputs
 
 - Correlation heatmap
